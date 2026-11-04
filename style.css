@@ -37,3 +37,5 @@ main{max-width:30rem;margin:0 auto;min-height:100dvh;padding:1.5rem 1.5rem 2.5re
 @media(min-width:900px){.watch{border-left:1px solid #ffffff14;border-right:1px solid #ffffff14;box-shadow:0 0 60px #f27aa822}}
 @media(min-width:900px){.home,.page{max-width:34rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.burst{display:none}}
+
+:focus-visible{outline:2px solid #c98fa6;outline-offset:2px}
