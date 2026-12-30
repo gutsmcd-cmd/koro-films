@@ -39,3 +39,17 @@ main{max-width:30rem;margin:0 auto;min-height:100dvh;padding:1.5rem 1.5rem 2.5re
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.burst{display:none}}
 
 :focus-visible{outline:2px solid #c98fa6;outline-offset:2px}
+
+.home .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 .25rem}
+.heart{min-width:44px;min-height:44px;line-height:1}
+@media(max-width:380px){
+ main{padding-left:1rem;padding-right:1rem}
+ .watch{padding:0}
+ .thumbs{gap:.3rem}
+ .thumbs .th{flex:0 1 3rem;min-width:0}
+ .thumbs img{display:block;width:100%;height:auto;aspect-ratio:2/3}
+}
+@media(max-width:380px){
+ .watch .row{gap:.5rem}
+ .watch .row .btn{padding:.8rem .35rem;font-size:.9rem}
+}
